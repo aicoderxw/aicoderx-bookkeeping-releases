@@ -16,11 +16,12 @@ https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/latest/downl
 
 | 版本 | versionCode | 日期 | 应用名 | 安装包 | 说明 |
 |---|---:|---|---|---|---|
-| **v1.1.1（latest）** | 3 | 2026-12-24 | 艾记 | [aiji-v1.1.1.apk](https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.1.1/aiji-v1.1.1.apk) | [release-notes/v1.1.1.md](release-notes/v1.1.1.md) |
+| **v1.2.0（latest）** | 4 | 2026-12-24 | 艾记 | [aiji-v1.2.0.apk](https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.2.0/aiji-v1.2.0.apk) | [release-notes/v1.2.0.md](release-notes/v1.2.0.md) |
+| v1.1.1 | 3 | 2026-12-24 | 艾记 | [aiji-v1.1.1.apk](https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.1.1/aiji-v1.1.1.apk) | [release-notes/v1.1.1.md](release-notes/v1.1.1.md) |
 | v1.1.0 | 2 | 2026-12-24 | 简记 | [jianji-v1.1.0.apk](https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.1.0/jianji-v1.1.0.apk) | [release-notes/v1.1.0.md](release-notes/v1.1.0.md) |
 | v1.0.0 | 1 | 2026-12-24 | 简记 | [jianji-v1.0.0.apk](https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.0.0/jianji-v1.0.0.apk) | [release-notes/v1.0.0.md](release-notes/v1.0.0.md) |
 
-当前 `update.json` 对应 **v1.1.1（versionCode 3，艾记）**。v1.1.0 及更早版本的应用名为「简记」，包名与签名相同，可直接升级到 v1.1.1。
+当前 `update.json` 对应 **v1.2.0（versionCode 4，艾记）**。v1.1.1 与更早版本包名与签名相同，可直接升级到 v1.2.0；v1.1.0 及更早版本的应用名为「简记」。
 
 ## 发布新版本
 

@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.1.1/aiji-v1.1.1.apk",
-  "sha256": "fe3e083efbdb2aa6f896a97e19e84f2e4d977685df75d1c26c693c8545d0bcf2",
-  "sizeBytes": 1907756,
+  "versionCode": 4,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.2.0/aiji-v1.2.0.apk",
+  "sha256": "e1ce293fe9d15bb46253013b370a5d01646b73a5e52c232d08c02e1bbed83316",
+  "sizeBytes": 1928212,
   "publishedAt": "2026-12-24",
   "releaseNotes": [
-    "应用更名为「艾记」（原「简记」），桌面图标名称、关于页面、隐私说明同步更新",
-    "导出的 CSV 默认文件名改为「艾记账单_yyyyMMdd_HHmm.csv」",
-    "包名、签名与本地数据保持不变，可直接覆盖升级，账单数据完整保留",
-    "应用内检查更新与下载安装流程不变"
+    "新增「分类管理」（我的 → 分类管理）：支持新建、重命名、更换图标与删除支出 / 收入分类",
+    "新增 7 个可选分类图标（咖啡、汽车、手机、宠物、音乐、运动、旅行），共 20 个图标可选",
+    "删除仍有账单的分类时需选择迁移目标，账单自动归入所选分类；每种类型至少保留一个分类",
+    "明细、记一笔、统计、月度汇总与 CSV 导出实时使用最新分类名称与图标"
   ]
 }
