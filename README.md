@@ -1,6 +1,6 @@
 # aicoderx-bookkeeping-releases
 
-> 「简记」Android 个人记账 App 的**版本发布仓库**：只存放安装包（APK）、更新清单（`update.json`）与发布说明。源码仓库 `aicoderxw/aicoderx-bookkeeping` 保持私有。
+> 「艾记」（原「简记」）Android 个人记账 App 的**版本发布仓库**：只存放安装包（APK）、更新清单（`update.json`）与发布说明。源码仓库 `aicoderxw/aicoderx-bookkeeping` 保持私有。
 
 ## 应用内更新地址
 
@@ -12,14 +12,15 @@ https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/latest/downl
 
 清单中的 `apkUrl` 指向对应版本的 APK 资产；应用会校验 `sizeBytes` 与 `sha256` 后再交给系统安装器。
 
-## 最新版本
+## 版本列表
 
-| 版本 | versionCode | 发布日期 | 安装包 | 说明 |
-|---|---:|---|---|---|
-| v1.1.0 | 2 | 2026-12-24 | [jianji-v1.1.0.apk](https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.1.0/jianji-v1.1.0.apk) | [release-notes/v1.1.0.md](release-notes/v1.1.0.md) |
-| v1.0.0 | 1 | 2026-12-24 | [jianji-v1.0.0.apk](https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.0.0/jianji-v1.0.0.apk) | [release-notes/v1.0.0.md](release-notes/v1.0.0.md) |
+| 版本 | versionCode | 日期 | 应用名 | 安装包 | 说明 |
+|---|---:|---|---|---|---|
+| **v1.1.1（latest）** | 3 | 2026-12-24 | 艾记 | [aiji-v1.1.1.apk](https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.1.1/aiji-v1.1.1.apk) | [release-notes/v1.1.1.md](release-notes/v1.1.1.md) |
+| v1.1.0 | 2 | 2026-12-24 | 简记 | [jianji-v1.1.0.apk](https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.1.0/jianji-v1.1.0.apk) | [release-notes/v1.1.0.md](release-notes/v1.1.0.md) |
+| v1.0.0 | 1 | 2026-12-24 | 简记 | [jianji-v1.0.0.apk](https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.0.0/jianji-v1.0.0.apk) | [release-notes/v1.0.0.md](release-notes/v1.0.0.md) |
 
-当前 `update.json` 对应 v1.1.0（versionCode 2）。
+当前 `update.json` 对应 **v1.1.1（versionCode 3，艾记）**。v1.1.0 及更早版本的应用名为「简记」，包名与签名相同，可直接升级到 v1.1.1。
 
 ## 发布新版本
 

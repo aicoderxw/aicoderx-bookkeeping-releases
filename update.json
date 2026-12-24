@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.1.0/jianji-v1.1.0.apk",
-  "sha256": "64a5e930fb2a03c2656688e9fbc97ea425291651e826500da9bfac26e5201c29",
-  "sizeBytes": 1907760,
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/aicoderxw/aicoderx-bookkeeping-releases/releases/download/v1.1.1/aiji-v1.1.1.apk",
+  "sha256": "fe3e083efbdb2aa6f896a97e19e84f2e4d977685df75d1c26c693c8545d0bcf2",
+  "sizeBytes": 1907756,
   "publishedAt": "2026-12-24",
   "releaseNotes": [
-    "新增应用内更新：启动时自动检查（每天最多一次，可在「我的」关闭），也可在「我的 → 检查更新」手动检查",
-    "更新包通过 HTTPS 从公开的 releases 仓库获取，下载后校验大小与 SHA-256，再交由系统安装器确认安装",
-    "新增「自动检查更新」开关与「检查更新」入口，隐私说明同步说明联网仅用于更新",
-    "账单数据仍只保存在本机，不会随更新检查上传"
+    "应用更名为「艾记」（原「简记」），桌面图标名称、关于页面、隐私说明同步更新",
+    "导出的 CSV 默认文件名改为「艾记账单_yyyyMMdd_HHmm.csv」",
+    "包名、签名与本地数据保持不变，可直接覆盖升级，账单数据完整保留",
+    "应用内检查更新与下载安装流程不变"
   ]
 }
